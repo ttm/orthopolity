@@ -1,8 +1,21 @@
 # Project status and handoff
 
-Last updated 26 November 2026. **Read this first in a new session.** It records what the authors
+Last updated 27 November 2026. **Read this first in a new session.** It records what the authors
 intend, what has been done and found, the current assessment, and the next steps, with pointers
 to the files that hold the details.
+
+**27 November — journal copies prepared for author review.** The provisional
+venue is *Journal of Physics: Complexity*, as a Research Paper. The
+[author brief](jphys-complexity-author-review.md) records the proposed keywords,
+funding options, disclosure guidance and information that only the authors can
+confirm. The local review package is in `output/pdf/jphys-author-review/`.
+It includes a 12-point article, its editable sources, the supplement and a
+draft cover letter. The editable files reproduce the 15-page article in a clean
+directory. All 87 formerly local link regions in the 79-page supplement now
+open pinned public destinations. Its 75 bookmarks, 21 figures and scientific
+body text were checked against the published supplement. The public manuscript
+is still available at the 26 November link below. Journal submission is
+pending the authors' choice and declarations.
 
 **26 November — revised article published and submission sources checked.**
 The [13-page article](https://raw.githubusercontent.com/ttm/orthopolity/fc6cb30d3438e34e2a31ae938d8e5222511bcd4a/docs/paper.pdf)

@@ -14,6 +14,9 @@ results/exploration/
 .playwright-mcp/
 output/playwright/
 
+# Local journal review files can contain unpublished author declarations.
+output/pdf/jphys-author-review/
+
 # Large public chemostat bundle and its extracted R workspace (~193 MB together).
 # Their checksums are retained in acquisition.json and archive-members.json;
 # restore with `make restore-chemostat-bundle`.
