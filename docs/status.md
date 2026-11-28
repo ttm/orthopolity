@@ -1,8 +1,28 @@
 # Project status and handoff
 
-Last updated 27 November 2026. **Read this first in a new session.** It records what the authors
+Last updated 28 November 2026. **Read this first in a new session.** It records what the authors
 intend, what has been done and found, the current assessment, and the next steps, with pointers
 to the files that hold the details.
+
+**28 November — revised the claim and its empirical limits.** The [main article](paper.md)
+now explains in Section 1 why a fixed total alone permits unequal shares and
+what it would take to predict equal shares in nature. Classical equipartition
+and a published model of plankton growth, division and predation illustrate
+how established theories account for particular allocations. Section 2 compares
+the inverse-cost prediction with the exponential probabilities obtained by
+maximizing entropy at fixed mean cost. A test must specify the resource, measure,
+range and observation period independently of the abundances, then predict a
+second condition in which a competing explanation differs. The tolerance for
+failure must be set before checking the outcome.
+
+Section 6 proposes a prospective test in two balanced cell populations. If
+the independently measured birth-mass distribution doubles in scale under the
+Section 3.4 assumptions, the biomass shares per mass doubling should shift
+by one interval. Persistence predicts the original shares. This test awaits
+data. The 14-page article and 15-page journal review copy incorporate the
+revision. The Python suite ran 839 tests with 43 skips, and all 46 registered
+runs and 1,168 file references verified. The public article linked below is the
+26 November version. Journal choice and author declarations remain pending.
 
 **27 November — journal copies prepared for author review.** The provisional
 venue is *Journal of Physics: Complexity*, as a Research Paper. The

@@ -1,28 +1,28 @@
 # Orthopolity: a general law of resource allocation
 
-**A natural-law proposal, physical realizations and cosmic implications**
+**A proposed natural law, its mechanisms and its empirical limits**
 
-> Research manuscript, revised 26 November 2026. [Supporting material](https://raw.githubusercontent.com/ttm/orthopolity/78fcfc7247400702ccdb57c593dfcb6380849cd0/docs/supporting-material.pdf) contains the derivations, study designs and full comparisons.
+> Research manuscript, revised 28 November 2026. [Supporting material](https://raw.githubusercontent.com/ttm/orthopolity/78fcfc7247400702ccdb57c593dfcb6380849cd0/docs/supporting-material.pdf) contains the derivations, study designs and full comparisons.
 
 ## Abstract
 
-We propose orthopolity as a natural law of resource allocation. Nature tends
-to distribute a resource equally among classes of objects that concentrate
-it, relative to a physically specified measure. If the mean resource per
+We propose orthopolity as a natural law of resource allocation. The hypothesis
+is that natural systems tend to allocate equal shares of a resource to classes
+of equal weight under a physically specified measure. If the mean resource per
 object doubles, equal allocation requires half as many objects per unit of
-that measure. Conservation alone allows many other distributions. We derive
-equal allocation for a model of exchange between classes and show how a
-specified constraint changes the equilibrium. We then test a prediction in a
-computer experiment. Five workers competed for processor time. We replaced
+that measure. The empirical question is whether one can identify the resource,
+the measure and the conditions for equality before observing abundance. We
+derive equal sharing in a model of exchange between classes. In a separate
+experiment, five workers competed for processor time. We replaced
 the worker handling the largest matrices with a second worker on the smallest.
 Under equal time per worker, the measured job costs predicted that the smallest
 matrices would account for 78.8% of completed multiplications. Their observed
 share rose from 65.7% to 79.0%. In mixed algal cultures, a forecast based on
 two nutrient budgets after a nitrogen pulse fared no better than assuming
-that each algal group would retain its pre-pulse share of algal nitrogen. We also
-examine a cosmological conjecture about equal mass per doubling of halo mass.
-The evidence supports particular allocation mechanisms. How widely natural
-systems approach equal allocation remains an empirical question.
+that each algal group would retain its pre-pulse share of algal nitrogen. We
+also examine a cosmological conjecture about equal mass per doubling of halo
+mass. The results support particular mechanisms. The generality of the
+proposed law remains open.
 
 ## 1. The law in one picture
 
@@ -43,20 +43,32 @@ to four logarithmically spaced classes. The total budget is 32 units.*
 
 **We propose orthopolity as a natural law. Nature tends to allocate equal
 amounts of a resource to equally weighted classes of its concentrations.**
-A concentration can be an organism holding biomass, for example. The choice
-of classes matters. Grouping organisms by successive doublings of body mass
-asks whether each doubling holds the same biomass. Grouping them in one-gram
-intervals asks a different question. The opening example uses the first
-comparison, termed *log-orthopolic*.
+For organisms, the resource might be biomass. Giving each doubling of body
+mass equal weight asks whether the organisms in each interval hold the same
+total biomass (*log-orthopolic* allocation). Giving each one-gram interval
+equal weight makes a different prediction (*linear-orthopolic* allocation).
+The four stacks illustrate the first choice. Conservation fixes their
+combined total of 32 units. It permits many divisions besides eight per stack.
 
-The proposal originates with Fabbri and Oliveira Jr. (2017) and Fabbri
-(2024). Figure 1 shows the arithmetic once each class has been assigned eight
-units. The physical question is what would give the classes equal shares in
-the first place. We derive one mechanism, change its conditions, and examine
-which predictions survive in measured systems. Before measuring abundance,
-a test should specify the resource, the class widths, the range of sizes
-and the period over which equality is expected. It should also say how large
-a departure would count against the prediction.
+Established theories already explain some cases. Classical equipartition
+gives equal mean energy to each harmonic mode at thermal equilibrium
+(Section 3.3). A model of plankton growth, division and predation yields a
+steady size spectrum close to equal biomass per logarithmic interval
+(Cuesta et al., 2018). A size spectrum alone cannot tell us whether these
+ecological processes or the exchange mechanism of Section 3.1 produced it.
+
+Following Fabbri and Oliveira Jr. (2017) and Fabbri (2024), we propose that
+equal allocation recurs across systems even when its causes differ. Its
+generality depends on our ability to recognize the conditions in advance.
+
+To test that claim, specify the resource, class weights, size range and
+observation period independently of the abundances to be explained. Use the
+mechanism to predict the shares under a second condition where a competing
+explanation gives a different answer. Set a tolerance before the comparison.
+If the stated conditions hold and the discrepancy exceeds that tolerance even
+after allowing for measurement and sampling uncertainty, the prediction has
+failed for that system. Choosing a different resource or range after seeing
+the outcome starts a new hypothesis.
 
 ## 2. From the picture to a prediction
 
@@ -101,6 +113,7 @@ This is the relation $k^\alpha p(k)=\mathrm{constant}$ when size is measured
 in units of $k_0$. To read an exponent from a published density, one must know
 which size intervals its denominator counts. Since $d\ln k=dk/k$, the densities
 per logarithmic size and per linear size satisfy $p_{\log}=k p_{\rm lin}$.
+Table 1 gives both predictions in the units of a linear-size density.
 
 | Where resource is equal | Constant product | Predicted density per unit size |
 |---|---|---|
@@ -117,6 +130,13 @@ width. A resource requirement can also vary with size in ways other than a
 power law. For any positive $\bar q$, let $Z=\int_D (1/\bar q)\,d\mu$.
 When $0<Z<\infty$, the neutral probability density is
 $p_\mu=1/(Z\bar q)$. We call these *natural (orthopolic) distributions*.
+
+Maximum entropy answers a related question with a different prediction.
+For finitely many equally weighted classes with per-object costs $q_j>0$,
+maximizing the entropy of the object probabilities $p_j$ at a fixed mean
+cost gives $p_j\propto e^{-\lambda q_j}$, with $\lambda$ set by that mean
+(Jaynes, 1957). Equal resource per class gives $q_jp_j=\mathrm{constant}$,
+so object probabilities vary inversely with cost (Supporting S2.2).
 
 ### 2.3 What accounting makes unavoidable
 
@@ -223,6 +243,15 @@ costs. In c the neutral and preference contributions to each class's rate of
 change cancel. Panel d shows the approach to equilibrium with the preference
 absent, imposed or removed. Dashed lines give the spectral-gap bounds.
 Supporting S3.1 gives the finite-packet fluctuations.*
+
+Communicating vessels give the exchange rule a physical interpretation. Take
+two upright cylinders with bases at the same height, a fixed volume of one
+liquid and equal surface pressures. With a connector of negligible storage
+and constant hydraulic resistance, the volume current is proportional to the
+height difference. At equilibrium the heights agree, so a cylinder with twice
+the cross-sectional area holds twice the volume. The areas supply the reference
+weights. Changing only the resistance changes the approach time and leaves
+the final shares fixed (Supporting S3.7).
 
 The exchange rule matters even when the budget is fixed. In a model that
 assembles and breaks up whole objects at equal rates for each feasible forward
@@ -400,8 +429,10 @@ For both workloads the measured change in each class's CPU share was within
 the completed-job profiles differed from their forecasts by 0.0021--0.0124 in
 total variation (half the sum of absolute share errors over all five classes).
 Using cost proportional to matrix side length gave errors of 0.126--0.273.
-The separate timings therefore predicted the redistribution in this runtime.
-All trials used one machine. Transfer to another scheduler remains untested.
+The intervention distinguishes equal time per worker from equal time per
+occupied class. Dividing each class's predicted CPU share by its measured
+cost gives its relative job count. The agreement shows how well the costs
+measured in separate runs transferred on this machine. Transfer to another scheduler remains untested.
 [Intervention report](https://github.com/ttm/orthopolity/blob/78fcfc7247400702ccdb57c593dfcb6380849cd0/docs/dimensionality-intervention.md) and supporting S5.1.
 
 ### 4.3 Biological closure, predicted means and failed responses
@@ -419,8 +450,10 @@ biomass allocation would require measuring coexisting size classes
 
 Two other tests show what a biological explanation still has to predict. The
 cell-cycle model of Section 3.4 overestimated mean *E. coli* cell length by
-2.72% and 0.447% in two media. It also overestimated variability and failed the
-joint criterion (Gangan and Athale, 2017, supporting S5.6). After a nutrient
+2.72% and 0.447% in two media. It improved the mean prediction relative to
+sampling a single lineage, but overestimated variability. The specified
+comparison required improvement on both outcomes (Gangan and Athale, 2017,
+supporting S5.6). After a nutrient
 pulse in twelve held-out chemostat communities, a model with two resource
 budgets predicted the redistribution of algal nitrogen no more accurately
 than carrying the initial shares forward. Even allowing the relative weights
@@ -562,14 +595,19 @@ that accounts for large jumps, exchange with diffuse matter and unresolved
 motion between outputs, followed by a prediction for a separate population
 (Supporting Figure S21).
 
-Figure 1 starts with a stipulated budget of eight units per class. The law
-becomes predictive when physics can supply that premise, or predict a specific
-departure from it. In the worker experiment, advance measurements of time per
-job allowed a change in worker numbers to predict a change in completions.
-For natural populations the corresponding test is to identify, before counting
-the objects, which resource the classes share, why the chosen intervals should
-receive equal amounts, and what will happen when the allocation conditions
-change.
+Figure 1 gives each class eight units by construction. A prospective test in
+two living populations could predict biomass shares from independent
+measurements of newborn cells. Suppose both populations meet the growth and
+division assumptions of Section 3.4, and the distribution of birth masses in
+the second is the first scaled up by a factor of two. The cell-cycle model
+then predicts that the biomass share formerly in the interval from $m$ to $2m$
+will now be found from $2m$ to $4m$. Carrying the original shares forward
+predicts no shift. Where neighboring shares differ, the forecasts can be
+distinguished by weighing cells in separate population snapshots using the
+same size intervals throughout. Agreement would support the cell-cycle
+explanation in those populations. The broader test for orthopolity is whether
+we can identify in advance where else equal allocation, or a specified
+departure from it, will occur.
 
 ## Data and code availability
 
@@ -590,7 +628,7 @@ and the bacterial birth and division measurements come from published figures
 (Nelson et al., 2019a,b; Pillepich et al., 2019). Its
 [replay instructions](https://github.com/ttm/orthopolity/blob/78fcfc7247400702ccdb57c593dfcb6380849cd0/docs/cosmic-transport-development-results-2026-11-22.md)
 identify the 27 simulation files to obtain from IllustrisTNG.
-The [data notices](https://github.com/ttm/orthopolity/blob/78fcfc7247400702ccdb57c593dfcb6380849cd0/data/NOTICE.md)
+The [data notices](https://github.com/ttm/orthopolity/blob/59b5c7a602832353b0af86ec771509f4324cc48e/data/NOTICE.md)
 record source-specific access and reuse terms. The 2017 manuscript cited
 below was supplied for private inspection.
 
@@ -612,6 +650,11 @@ Coupé, C., Oh, Y. M., Dediu, D., and Pellegrino, F. (2019). Different languages
 similar encoding efficiency: Comparable information rates across the human
 communicative niche. *Science Advances*, 5, eaaw2594.
 <https://doi.org/10.1126/sciadv.aaw2594>.
+
+Cuesta, J. A., Delius, G. W., and Law, R. (2018). Sheldon spectrum and the
+plankton paradox: two sides of the same coin—a trait-based plankton
+size-spectrum model. *Journal of Mathematical Biology*, 76, 67–96.
+<https://doi.org/10.1007/s00285-017-1132-7>.
 
 Deal, E., Perron, J. T., Kusack, K., Benavides, S., Bradley, R., Zhang, Q., Kamrin, K.,
 and Venditti, J. G. (2026). Generalizing sediment transport experiments from narrow
@@ -657,6 +700,9 @@ ocean size spectrum from bacteria to whales. *Science Advances*, 7, eabh3732.
 Haus, H. A., and Melcher, J. R. (1989). *Electromagnetic Fields and Energy*.
 Prentice-Hall. Section 11.2, Poynting's theorem.
 <https://web.mit.edu/6.013_book/www/chapter11/11.2.html>.
+
+Jaynes, E. T. (1957). Information theory and statistical mechanics.
+*Physical Review*, 106, 620–630. <https://doi.org/10.1103/PhysRev.106.620>.
 
 Keshavarz, A., Wang, Y., and Boyd, S. (2011). Imputing a Convex Objective Function.
 *2011 IEEE International Symposium on Intelligent Control*, 613–619.

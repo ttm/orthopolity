@@ -1,6 +1,6 @@
 # Author review for Journal of Physics: Complexity
 
-Prepared 27 November 2026 for a possible Research Paper submission. The
+Updated 28 November 2026 for a possible Research Paper submission. The
 journal accepts work across the physical, biological and social sciences.
 The paper's contribution to that audience is a testable distinction. Equal
 allocation predicts abundance once the resource cost and the class measure
@@ -14,7 +14,7 @@ prediction. [Journal scope and article types](https://publishingsupport.iopscien
 | Title | Orthopolity: a general law of resource allocation |
 | Article type | Research Paper |
 | Review model | Single-anonymous, subject to author confirmation. The article cites its publicly identifiable repository. |
-| Abstract | Use the 197-word abstract in the [published draft](https://github.com/ttm/orthopolity/blob/fc6cb30d3438e34e2a31ae938d8e5222511bcd4a/docs/paper.md#abstract). |
+| Abstract | Use the 197-word [manuscript abstract](paper.md#abstract). |
 | Keywords | Resource allocation, size spectra, scaling laws, exchange processes, complex systems |
 | Supplement title | Orthopolity supplement |
 | Supplement description | Derivations, study designs, forecast comparisons and halo transport diagnostics for the proposed law of resource allocation. |
