@@ -1,8 +1,17 @@
 # Project status and handoff
 
-Last updated 29 November 2026. **Read this first in a new session.** It records what the authors
+Last updated 30 November 2026. **Read this first in a new session.** It records what the authors
 intend, what has been done and found, the current assessment, and the next steps, with pointers
 to the files that hold the details.
+
+**30 November — the yeast forecast is public before an independent census.**
+The [dated forecast and scoring protocol](https://github.com/ttm/orthopolity/blob/339c7c8f908d6df2bd0156e25051c084c449640a/docs/cell-mass-shift.md)
+and both pilot calculations are available at revision `339c7c8`. The first
+data inquiry asks for all-age wild-type dry masses under the original growth
+condition, including septated cells. Such a census could test the baseline
+prediction even if measurements in a second condition are unavailable.
+The [manuscript](https://raw.githubusercontent.com/ttm/orthopolity/08b68c7679d8df5de37900e2bce9a835e76ff66e/docs/paper.pdf)
+is ready for a coauthor decision on submission to *Journal of Physics: Complexity*.
 
 **29 November — first measured birth-mass forecast.** The [revised article](https://raw.githubusercontent.com/ttm/orthopolity/08b68c7679d8df5de37900e2bce9a835e76ff66e/docs/paper.pdf)
 is public. A separate [fission-yeast experiment note](cell-mass-shift.md)
