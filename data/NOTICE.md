@@ -1,5 +1,13 @@
 # Third-party data notice
 
+The [fission-yeast calibration workbook](cell-mass-shift/2026-11-28/elife-64901-fig2-figsupp3-data2-v2.xlsx)
+is the unmodified Figure 2, figure supplement 3, source data 2 of Odermatt et
+al. (2021), *Variations of intracellular density during the cell cycle arise
+from tip-growth regulation in fission yeast*. The authors made it available
+under CC BY 4.0. Our bin predictions and terminal-mass comparison are derived
+from their dry-mass measurements. [Article and source data](https://doi.org/10.7554/eLife.64901)
+· [License](https://creativecommons.org/licenses/by/4.0/)
+
 `data/fragmentation-candidates/2026-10-28/` retains unchanged small workbooks,
 metadata and explicitly identified derived inspections from three **CC BY 4.0**
 archives: Lin et al., [Zenodo 3692315](https://doi.org/10.5281/zenodo.3692315);

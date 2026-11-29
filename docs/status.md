@@ -1,8 +1,23 @@
 # Project status and handoff
 
-Last updated 28 November 2026. **Read this first in a new session.** It records what the authors
+Last updated 29 November 2026. **Read this first in a new session.** It records what the authors
 intend, what has been done and found, the current assessment, and the next steps, with pointers
 to the files that hold the details.
+
+**29 November — first measured birth-mass forecast.** The [revised article](https://raw.githubusercontent.com/ttm/orthopolity/08b68c7679d8df5de37900e2bce9a835e76ff66e/docs/paper.pdf)
+is public. A separate [fission-yeast experiment note](cell-mass-shift.md)
+reports a calibration from 78 complete cycles in Odermatt et al. (2021).
+Conditional on their birth masses representing a chronological lineage, the
+model assigns 63.37% of biomass to cells of 32 to <64 pg. A twofold shift of
+the entire birth distribution would move that share to 64 to <128 pg. In the
+same trajectories, median dry mass in the last frame before separation was
+50.28 pg compared with 49.73 pg from doubling median birth mass. The cumulative
+distributions differed by 0.0308 doublings in Wasserstein distance. The
+workbook has no culture or parent identifiers. These measurements check one
+model premise and supply a forecast. Independent population shares remain
+unmeasured in this study. The bacterial candidate excludes visibly constricting
+cells from its snapshots. The next acquisition is culture-identified dry mass
+at birth and in separate all-age snapshots under two balanced conditions.
 
 **28 November — revised the claim and its empirical limits.** The [main article](paper.md)
 now explains in Section 1 why a fixed total alone permits unequal shares and

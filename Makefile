@@ -25,7 +25,7 @@ STUDY_OUTPUT_ROOT ?= build/reproductions
 .PHONY: class-exchange class-exchange-report class-exchange-registry
 .PHONY: thermal-sources thermal-radiation thermal-radiation-registry
 .PHONY: inverse-resources inverse-resources-registry linguistic-sources linguistic-resources linguistic-resources-registry
-.PHONY: cell-division-sources cell-division cell-division-registry
+.PHONY: cell-division-sources cell-division cell-division-registry cell-mass-shift
 .PHONY: hydrolakes-sources restore-hydrolakes lake-gyration uk-lake-gyration
 .PHONY: geometry-registry
 .PHONY: hydrobasins-sources restore-hydrobasins lake-metric-followup metric-followup-registry
@@ -94,7 +94,7 @@ SUPPORT_IMAGES := results/inverse-resources/inverse-resources.png \
  results/whole-object-assembly-2026-10-31/whole-object-assembly.png \
  results/cosmic-binned-transport-2026-11-22/figures/endpoint-current-primary.png
 
-all: data test analyses topology-design cosmic-transport-design biome-stock-audit rlc-boundary hotbox-transfer fragmentation-sources fragmentation-boundary whole-object-assembly
+all: data test analyses topology-design cosmic-transport-design biome-stock-audit rlc-boundary hotbox-transfer fragmentation-sources fragmentation-boundary whole-object-assembly cell-mass-shift
 
 cosmic-transport-design: ## manufactured measurement/transport checks; no cosmic catalogue inputs
 	$(PY) experiments/check_cosmic_transport_design.py
@@ -457,6 +457,11 @@ cell-division: cell-division-sources ## replay the frozen published-summary tran
 
 cell-division-registry: ## archive/audit the retained bacterial summary comparison
 	$(PY) experiments/register_cell_division.py
+
+cell-mass-shift: ## replay the yeast calibration and pre-division check from the verified workbook
+	mkdir -p $(STUDY_OUTPUT_ROOT)/cell-mass-shift
+	$(PY) experiments/run_cell_mass_shift.py yeast-calibration > $(STUDY_OUTPUT_ROOT)/cell-mass-shift/odermatt-calibration.json
+	$(PY) experiments/run_cell_mass_shift.py yeast-terminal-check > $(STUDY_OUTPUT_ROOT)/cell-mass-shift/odermatt-terminal-check.json
 
 linguistic-sources: ## offline: verify pinned corpus and pronunciation source files
 	$(PY) experiments/fetch_linguistic_resources.py

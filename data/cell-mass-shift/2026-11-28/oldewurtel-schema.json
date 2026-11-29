@@ -1,0 +1,417 @@
+{
+  "archive_url": "https://datadryad.org/api/v2/versions/130274/download",
+  "provider_file_id": 815836,
+  "inner_file": "PNAS_roiData.zip",
+  "inner_sha256": "969db2271024186ef744bf74eced9e015b96a55e61c7c827d4ca933400aa706f",
+  "inner_bytes": 7825530,
+  "mat_files": 127,
+  "all_field_names": [
+    "PhC_cam2_lengthSmooth_um",
+    "PhC_cam2_massDens_gperml",
+    "PhC_cam2_surfaceToMass_um2pg",
+    "PhC_cam2_surfaceToVolume_1overum",
+    "PhC_cam2_surface_um2",
+    "PhC_cam2_volume_fL",
+    "lengthSmooth_um",
+    "massDens_gperml",
+    "mass_pg",
+    "surfaceToMass_um2pg",
+    "surfaceToVolume_1overum",
+    "surface_um2",
+    "time_min",
+    "totalIntPhi",
+    "volume_fL",
+    "width_um"
+  ],
+  "relevant_files": [
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/NCM3722_MOPS_Man_1.mat",
+      "n_regions": 652,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/NCM3722_MOPS_Man_2.mat",
+      "n_regions": 339,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/NCM3722_MOPS_Glc_CAA_2.mat",
+      "n_regions": 368,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/NCM3722_MOPS_Glc_CAA_1.mat",
+      "n_regions": 262,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/NCM3722_MOPS_Glc_2.mat",
+      "n_regions": 139,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "totalIntPhi",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/MG1655_MOPS_Glc_CAA_1.mat",
+      "n_regions": 146,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/MG1655_MOPS_Glycerol_1.mat",
+      "n_regions": 274,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "totalIntPhi",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/NCM3722_MOPS_Glycerol_2.mat",
+      "n_regions": 339,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "totalIntPhi",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/NCM3722_MOPS_Glc_1.mat",
+      "n_regions": 67,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "totalIntPhi",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/MG1655_MOPS_Glc_CAA_2.mat",
+      "n_regions": 118,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/MG1655_MOPS_Glycerol_2.mat",
+      "n_regions": 253,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "totalIntPhi",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/NCM3722_MOPS_Glycerol_1.mat",
+      "n_regions": 528,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "totalIntPhi",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/MG1655_MOPS_rich_2.mat",
+      "n_regions": 30,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "totalIntPhi",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/NCM3722_MOPS_rich_1.mat",
+      "n_regions": 53,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/MG1655_MOPS_Glc_1.mat",
+      "n_regions": 134,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "totalIntPhi",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/MG1655_MOPS_rich_1.mat",
+      "n_regions": 69,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/NCM3722_MOPS_rich_2.mat",
+      "n_regions": 11,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "totalIntPhi",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/MG1655_MOPS_Glc_2.mat",
+      "n_regions": 148,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "totalIntPhi",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/MG1655_MOPS_Man_2.mat",
+      "n_regions": 574,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2A-C S6_steady-state growth/MG1655_MOPS_Man_1.mat",
+      "n_regions": 696,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig S10_Control experiments for time-lapse drug treatment and nutrient shifts/agar pad steady-state rich medium.mat",
+      "n_regions": 108,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "totalIntPhi",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig S10_Control experiments for time-lapse drug treatment and nutrient shifts/flow chamber steady-state Glucose+CAA.mat",
+      "n_regions": 29,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "totalIntPhi",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig S10_Control experiments for time-lapse drug treatment and nutrient shifts/flow chamber steady-state glucose.mat",
+      "n_regions": 144,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "totalIntPhi",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig S10_Control experiments for time-lapse drug treatment and nutrient shifts/flow chamber steady-state mannose.mat",
+      "n_regions": 45,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "totalIntPhi",
+        "volume_fL",
+        "width_um"
+      ]
+    },
+    {
+      "name": "PNAS_roiData/Fig 2F S8_Division/Division happens after last time-point for each cell.mat",
+      "n_regions": 54,
+      "fields": [
+        "lengthSmooth_um",
+        "massDens_gperml",
+        "mass_pg",
+        "surfaceToMass_um2pg",
+        "surfaceToVolume_1overum",
+        "surface_um2",
+        "time_min",
+        "volume_fL",
+        "width_um"
+      ]
+    }
+  ]
+}

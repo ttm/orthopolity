@@ -1,6 +1,13 @@
 # Research roadmap
 
-## Active direction: updated 22 November 2026
+## Active direction: updated 29 November 2026
+
+The [cell-mass experiment](cell-mass-shift.md) now has a forecast from 78
+measured fission-yeast birth masses and a completed check against terminal
+masses. The outstanding measurement is the distribution of total dry mass in
+independent snapshots under two balanced conditions. The experiment note
+records the candidate archives, missing observations and decision rule fixed
+for that comparison.
 
 The [cosmic-test task ledger](cosmic-test-roadmap-2026-11-11.md) records the
 completed mechanism review, three-archive audit and independent input/target

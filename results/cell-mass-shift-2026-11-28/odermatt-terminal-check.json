@@ -1,0 +1,10 @@
+{
+  "complete_cycles": 78,
+  "measurement": "Final frame before daughter separation",
+  "median_terminal_mass_pg": 50.28441036303515,
+  "protocol_sha256": "8099efaa70839eaf618e10088b93c61c0037f18e6693f54d701cb2f6d400ad18",
+  "ratio_of_terminal_to_doubled_birth_medians": 1.0111717755381318,
+  "terminal_vs_twice_birth_wasserstein_octaves": 0.030807786041065103,
+  "twice_median_birth_mass_pg": 49.7288508040827,
+  "workbook_sha256": "9342240090e69d59fade232de7ac8bb418a8f8bab794650de96678fedba139b6"
+}
