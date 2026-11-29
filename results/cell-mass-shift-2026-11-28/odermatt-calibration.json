@@ -1,0 +1,47 @@
+{
+  "baseline_predicted_mass_shares_including_tails": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.36459912474000233,
+    0.6336908474847225,
+    0.0017100277752751802,
+    0.0,
+    0.0
+  ],
+  "birth_mass_pg": {
+    "maximum": 34.104002300392,
+    "median": 24.86442540204135,
+    "minimum": 19.6360295446597
+  },
+  "births": 78,
+  "design_sha256": "34d7371363daa081dcbdd3cbcb3fe288573191343d82615f7963cf50da53d13e",
+  "edges_pg": [
+    1.0,
+    2.0,
+    4.0,
+    8.0,
+    16.0,
+    32.0,
+    64.0,
+    128.0,
+    256.0
+  ],
+  "hypothetical_double_birth_mass_shares_including_tails": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.36459912474000233,
+    0.6336908474847225,
+    0.0017100277752751802,
+    0.0
+  ],
+  "scope": "Single-condition calibration using complete cycles of unknown sampling weights",
+  "study": "https://doi.org/10.7554/eLife.64901",
+  "workbook_sha256": "9342240090e69d59fade232de7ac8bb418a8f8bab794650de96678fedba139b6"
+}
