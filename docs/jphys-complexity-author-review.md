@@ -1,6 +1,6 @@
 # Author review for Journal of Physics: Complexity
 
-Updated 28 November 2026 for a possible Research Paper submission. The
+Updated 30 November 2026 for a possible Research Paper submission. The
 journal accepts work across the physical, biological and social sciences.
 The paper's contribution to that audience is a testable distinction. Equal
 allocation predicts abundance once the resource cost and the class measure
