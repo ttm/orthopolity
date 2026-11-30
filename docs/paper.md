@@ -2,7 +2,7 @@
 
 **A proposed natural law, its mechanisms and its empirical limits**
 
-> Research manuscript, revised 28 November 2026. [Supporting material](https://raw.githubusercontent.com/ttm/orthopolity/78fcfc7247400702ccdb57c593dfcb6380849cd0/docs/supporting-material.pdf) contains the derivations, study designs and full comparisons.
+> Research manuscript, revised 30 November 2026. [Supporting material](https://raw.githubusercontent.com/ttm/orthopolity/78fcfc7247400702ccdb57c593dfcb6380849cd0/docs/supporting-material.pdf) contains the derivations, study designs and full comparisons.
 
 ## Abstract
 
@@ -595,23 +595,28 @@ that accounts for large jumps, exchange with diffuse matter and unresolved
 motion between outputs, followed by a prediction for a separate population
 (Supporting Figure S21).
 
-Figure 1 gives each class eight units by construction. A prospective test in
-two living populations could predict biomass shares from independent
-measurements of newborn cells. Suppose both populations meet the growth and
-division assumptions of Section 3.4, and the distribution of birth masses in
-the second is the first scaled up by a factor of two. The cell-cycle model
-then predicts that the biomass share formerly in the interval from $m$ to $2m$
-will now be found from $2m$ to $4m$. Carrying the original shares forward
-predicts no shift. Where neighboring shares differ, the forecasts can be
-distinguished by weighing cells in separate population snapshots using the
-same size intervals throughout. Agreement would support the cell-cycle
-explanation in those populations. The broader test for orthopolity is whether
-we can identify in advance where else equal allocation, or a specified
-departure from it, will occur.
+Figure 1 gives each class eight units by construction. For living cells, we
+can predict the shares from measurements at birth. Odermatt et al. (2021)
+measured the birth masses of 78 wild-type fission yeast cells. From those
+measurements, the model in Section 3.4 predicts that cells weighing 32 to
+under 64 pg hold about 63% of the total dry biomass in an asynchronous
+population grown under the same conditions. This forecast assumes that the
+tracked cells represent the birth-mass distribution along a stationary
+lineage. We have published the [forecast and scoring rule](https://github.com/ttm/orthopolity/blob/339c7c8f908d6df2bd0156e25051c084c449640a/docs/cell-mass-shift.md).
+An independent census that includes dividing cells can now test the prediction.
+
+If the entire birth-mass distribution doubles in scale in a second
+population under the same model assumptions, the predicted 63% share shifts
+up one mass doubling, to cells weighing 64 to under 128 pg. Carrying the
+first population's observed shares forward predicts no shift. Agreement
+would support the cell-cycle explanation in those populations. The broader
+test for orthopolity is whether we can identify in advance where else equal
+allocation, or a specified departure from it, will occur.
 
 ## Data and code availability
 
-The code, input records and numerical results used here are available in
+The code, input records and numerical results for Sections 2–5 and the halo
+analysis are available in
 [the study repository, revision 78fcfc7](https://github.com/ttm/orthopolity/tree/78fcfc7247400702ccdb57c593dfcb6380849cd0).
 The [run registry](https://github.com/ttm/orthopolity/blob/78fcfc7247400702ccdb57c593dfcb6380849cd0/docs/run-registry.md)
 links each registered forecast to its inputs, algorithm and outcome.
@@ -628,7 +633,7 @@ and the bacterial birth and division measurements come from published figures
 (Nelson et al., 2019a,b; Pillepich et al., 2019). Its
 [replay instructions](https://github.com/ttm/orthopolity/blob/78fcfc7247400702ccdb57c593dfcb6380849cd0/docs/cosmic-transport-development-results-2026-11-22.md)
 identify the 27 simulation files to obtain from IllustrisTNG.
-The [data notices](https://github.com/ttm/orthopolity/blob/59b5c7a602832353b0af86ec771509f4324cc48e/data/NOTICE.md)
+The [data notices](https://github.com/ttm/orthopolity/blob/339c7c8f908d6df2bd0156e25051c084c449640a/data/NOTICE.md)
 record source-specific access and reuse terms. The 2017 manuscript cited
 below was supplied for private inspection.
 
@@ -723,6 +728,11 @@ Nelson, D., et al. (2019a). The IllustrisTNG simulations: public data release.
 Nelson, D., et al. (2019b). First results from the TNG50 simulation: galactic outflows
 driven by supernovae and black hole feedback. *Monthly Notices of the Royal Astronomical
 Society*, 490, 3234–3261. <https://doi.org/10.1093/mnras/stz2306>.
+
+Odermatt, P. D., Miettinen, T. P., Lemière, J., Kang, J. H., Bostan, E.,
+Manalis, S. R., Huang, K. C., and Chang, F. (2021). Variations of intracellular
+density during the cell cycle arise from tip-growth regulation in fission yeast.
+*eLife*, 10, e64901. <https://doi.org/10.7554/eLife.64901>.
 
 Piantadosi, S. T., Tily, H., and Gibson, E. (2011). Word lengths are optimized for
 efficient communication. *Proceedings of the National Academy of Sciences*,
