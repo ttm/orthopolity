@@ -132,8 +132,28 @@ already let us check the first forecast.
 ## Reproduce or score
 
 `make cell-mass-shift PY=python3.11` regenerates both pilot results from the
-checksummed workbook in `build/reproductions/cell-mass-shift/`. The planned
-test reads four distinct CSV samples. Each has the columns
+checksummed workbook in `build/reproductions/cell-mass-shift/`.
+
+**If only the baseline census arrives**, confirm from its sampling records that
+it comes from independent wild-type cultures under the original condition and
+covers the full cell cycle, including septated cells. Preserve the source table
+and the mapping from cells and fields to cultures. Prepare one row per cell
+with columns `replicate_id,cell_id,mass_pg`, where a replicate is a biological
+culture. Check the published forecast directly with this table.
+
+```sh
+python3 experiments/run_cell_mass_shift.py score-yeast-baseline --snapshot-a snapshot-a.csv --output baseline-comparison.json
+```
+
+This comparison uses the published bin edges and predicted shares, including
+the 63.37% forecast for the 32 to <64 pg interval. The numerical criterion
+applies to the whole profile. Step 3 above specifies a total variation distance
+of at most 0.10 between the predicted shares and the mean observed shares,
+giving each culture equal weight. Report the individual culture results as
+well. One culture can check the prediction once. Testing the shift requires a
+second condition.
+
+**For the two-condition test**, prepare four distinct CSV samples. Each has the columns
 `replicate_id,cell_id,mass_pg`. Replicate IDs must identify actual, distinct
 cultures across the four samples. The scoring command checks the SHA-256 digest
 recorded when the forecast was frozen (set `FORECAST_SHA256` below to that digest).

@@ -16,6 +16,12 @@ large jumps stopped the forecast based on gradual growth. Extended
 derivations and comparison statistics are in the supporting material. The
 [11-page PDF](paper.pdf) is the current copy for author review.
 
+The [baseline-only scoring command](cell-mass-shift.md#reproduce-or-score)
+compares an independent census with the published forecast across all
+logarithmic dry-mass bins. It gives each culture equal weight and reports the
+distance for each culture and for their mean. The published 0.10 tolerance
+applies to the mean comparison.
+
 **30 November — second manuscript revision after author discussion.** The
 [article](paper.md) opens with fifteen people whose groups hold equal totals
 while individuals hold unequal amounts. The introduction explains why
@@ -39,8 +45,16 @@ and both pilot calculations are available at revision `339c7c8`. The first
 data inquiry asks for all-age wild-type dry masses under the original growth
 condition, including septated cells. Such a census could test the baseline
 prediction even if measurements in a second condition are unavailable.
-The [manuscript](https://raw.githubusercontent.com/ttm/orthopolity/08b68c7679d8df5de37900e2bce9a835e76ff66e/docs/paper.pdf)
-is ready for a coauthor decision on submission to *Journal of Physics: Complexity*.
+The lead author has sent the data inquiry and the
+[manuscript](https://raw.githubusercontent.com/ttm/orthopolity/08b68c7679d8df5de37900e2bce9a835e76ff66e/docs/paper.pdf)
+for coauthor review. The submission decision depends on coauthor feedback and
+publication-cost coverage at *Journal of Physics: Complexity*. The baseline
+experiment can proceed independently as soon as suitable measurements arrive.
+
+The link sent for coauthor review pointed to the 28 November version. The
+next manuscript revision cited Odermatt et al. (2021), gave the predicted
+biomass share in a fixed dry-mass interval and identified the independent
+census that can test it.
 
 **29 November — first measured birth-mass forecast.** The [revised article](https://raw.githubusercontent.com/ttm/orthopolity/08b68c7679d8df5de37900e2bce9a835e76ff66e/docs/paper.pdf)
 is public. A separate [fission-yeast experiment note](cell-mass-shift.md)

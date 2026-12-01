@@ -7,6 +7,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 import numpy as np
 
@@ -50,6 +51,31 @@ class MassShiftTests(unittest.TestCase):
         self.assertAlmostEqual(shift.birth_doubling_distance(a, b), 0)
         b["b2"] *= 2
         self.assertAlmostEqual(shift.birth_doubling_distance(a, b), .5)
+
+    def test_baseline_scores_equal_culture_mean_against_published_profile(self):
+        path = self.sample("wildtype", {"a": [16., 16., 32.] * 10, "b": [16., 32., 32.]})
+        result = shift.score_yeast_baseline(path)
+        self.assertEqual(result["snapshot_a"]["cells_per_replicate"], {"a": 30, "b": 3})
+        np.testing.assert_allclose(result["mean_observed"][5:7], [.35, .65])
+        self.assertAlmostEqual(result["baseline_prediction_tv"], .65 - .6336908474847225)
+        self.assertTrue(result["baseline_within_tolerance"])
+        self.assertTrue(all(r["tv"] > .10 for r in result["replicates"].values()))
+        changed = self.root / "changed.json"
+        changed.write_bytes(shift.YEAST_FORECAST.read_bytes() + b"\n")
+        with patch.object(shift, "YEAST_FORECAST", changed), self.assertRaisesRegex(ValueError, "published calibration"):
+            shift.score_yeast_baseline(path)
+
+    def test_baseline_cli_accepts_a_single_culture_and_protects_existing_output(self):
+        snapshot = self.sample("wildtype", {"only": [256.]})
+        output = self.root / "baseline.json"
+        cmd = [sys.executable, shift.__file__, "score-yeast-baseline",
+               "--snapshot-a", snapshot, "--output", output]
+        subprocess.run(cmd, check=True, capture_output=True)
+        report = json.loads(output.read_bytes())
+        self.assertEqual(report["baseline_prediction_tv"], 1.)
+        self.assertFalse(report["baseline_within_tolerance"])
+        self.assertEqual(report["mean_observed"][-1], 1.)
+        self.assertNotEqual(subprocess.run(cmd, capture_output=True).returncode, 0)
 
     @unittest.skipUnless(importlib.util.find_spec("openpyxl"), "published workbook needs openpyxl")
     def test_published_yeast_bins_and_terminal_frame(self):

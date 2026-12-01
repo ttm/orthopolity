@@ -18,6 +18,11 @@ from scipy.stats import wasserstein_distance
 
 PILOT_DESIGN = (Path(__file__).resolve().parents[1] / "data" / "cell-mass-shift" /
                 "2026-11-28" / "odermatt-calibration-design.json")
+YEAST_FORECAST = (Path(__file__).resolve().parents[1] / "results" / "cell-mass-shift-2026-11-28" /
+                  "odermatt-calibration.json")
+# Published at revision 339c7c8, before receipt of an independent census.
+YEAST_FORECAST_SHA256 = "94e76df52c23ed3e00420ac921a79d7000ac6f0ce3419faeabf440643a5fb5b0"
+BASELINE_TV_LIMIT = 0.10
 
 
 def read_masses(path):
@@ -173,6 +178,35 @@ def total_variation(first, second):
     return float(0.5 * np.abs(np.subtract(first, second)).sum())
 
 
+def score_yeast_baseline(snapshot_a):
+    """Score census biomass against the published forecast, weighting cultures equally."""
+    data = YEAST_FORECAST.read_bytes()
+    if hashlib.sha256(data).hexdigest() != YEAST_FORECAST_SHA256:
+        raise ValueError("Yeast forecast differs from the published calibration")
+    forecast = json.loads(data)
+    edges = check_edges(forecast["edges_pg"])
+    expected = forecast["baseline_predicted_mass_shares_including_tails"]
+    groups, receipt = read_masses(snapshot_a)
+    replicates = {}
+    for replicate, masses in groups.items():
+        observed = snapshot_shares(masses, edges)
+        replicates[replicate] = {"observed": observed.tolist(), "tv": total_variation(observed, expected)}
+    mean = np.mean([r["observed"] for r in replicates.values()], axis=0)
+    error = total_variation(mean, expected)
+    return {
+        "scope": "Numerical comparison of baseline biomass shares per dry-mass doubling",
+        "forecast_sha256": YEAST_FORECAST_SHA256,
+        "snapshot_a": receipt,
+        "edges_pg": edges.tolist(),
+        "predicted": expected,
+        "replicates": replicates,
+        "mean_observed": mean.tolist(),
+        "baseline_prediction_tv": error,
+        "baseline_tv_limit": BASELINE_TV_LIMIT,
+        "baseline_within_tolerance": error <= BASELINE_TV_LIMIT,
+    }
+
+
 def birth_doubling_distance(a, b):
     """Earth mover distance between log2(2 B_A) and log2(B_B), weighting cultures equally."""
     def log_sample(groups):
@@ -207,7 +241,7 @@ def freeze(edges, births_a, births_b, snapshot_a):
         "birth_prediction_a": prediction_a,
         "baseline_prediction_tv": baseline_error,
         "doubled_vs_persistence_tv": separation,
-        "planned_numerical_gates_met": distance <= 0.05 and baseline_error <= 0.10 and separation >= 0.25,
+        "planned_numerical_gates_met": distance <= 0.05 and baseline_error <= BASELINE_TV_LIMIT and separation >= 0.25,
         "forecasts_b": {
             "birth_prediction": mean_profile(b, edges, birth_shares),
             "baseline_doubled": doubled,
@@ -248,6 +282,8 @@ def main():
     terminal = stages.add_parser("yeast-terminal-check", help="Check the pre-division mass distribution")
     for stage in (pilot, terminal):
         stage.add_argument("--output", type=Path, help="Write a new JSON file (default: stdout)")
+    baseline = stages.add_parser("score-yeast-baseline", help="Score an independent census against the published yeast baseline")
+    baseline.add_argument("--snapshot-a", type=Path, required=True)
     fit = stages.add_parser("freeze", help="Write predictions before obtaining B snapshots")
     fit.add_argument("--edges-pg", type=float, nargs="+", required=True)
     for flag in ("--births-a", "--births-b", "--snapshot-a"):
@@ -256,13 +292,15 @@ def main():
     evaluate.add_argument("--forecast", type=Path, required=True)
     evaluate.add_argument("--forecast-sha256", required=True, help="Digest recorded at freeze")
     evaluate.add_argument("--snapshot-b", type=Path, required=True)
-    for stage in (fit, evaluate):
+    for stage in (baseline, fit, evaluate):
         stage.add_argument("--output", type=Path, required=True, help="New JSON file")
     args = parser.parse_args()
     if args.stage == "yeast-calibration":
         result = yeast_calibration(PILOT_DESIGN)
     elif args.stage == "yeast-terminal-check":
         result = yeast_terminal_check(PILOT_DESIGN)
+    elif args.stage == "score-yeast-baseline":
+        result = score_yeast_baseline(args.snapshot_a)
     elif args.stage == "freeze":
         result = freeze(args.edges_pg, args.births_a, args.births_b, args.snapshot_a)
     else:
