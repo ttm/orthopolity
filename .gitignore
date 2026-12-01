@@ -14,7 +14,8 @@ results/exploration/
 .playwright-mcp/
 output/playwright/
 
-# Local journal review files can contain unpublished author declarations.
+# Local publication planning and journal review files.
+/output/pdf/orthopolity-publication-brief.pdf
 output/pdf/jphys-author-review/
 
 # Large public chemostat bundle and its extracted R workspace (~193 MB together).
