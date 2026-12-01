@@ -1,8 +1,37 @@
 # Project status and handoff
 
-Last updated 30 November 2026. **Read this first in a new session.** It records what the authors
+Last updated 1 December 2026. **Read this first in a new session.** It records what the authors
 intend, what has been done and found, the current assessment, and the next steps, with pointers
 to the files that hold the details.
+
+**1 December — shorter standalone manuscript.** The [article](paper.md) is
+about a third shorter than the previous draft. It introduces equal group
+totals and individual inequality with 32 coins, then derives the linear and
+logarithmic count predictions from one accounting equation. Each physical
+example states when equal shares arise and what changes them. The 100 ms
+worker calculation and the failed algal forecast carry the evidence section,
+with brief summaries of other studies. The yeast section gives the 63.37%
+prediction and the independent census test. The halo section explains why
+large jumps stopped the forecast based on gradual growth. Extended
+derivations and comparison statistics are in the supporting material. The
+[11-page PDF](paper.pdf) is the current copy for author review.
+
+**30 November — second manuscript revision after author discussion.** The
+[article](paper.md) opens with fifteen people whose groups hold equal totals
+while individuals hold unequal amounts. The introduction explains why
+reducing inequality can require sustained effort when the processes that
+generate it keep operating. It ends with a roadmap. Section 2 derives the
+count predictions with a numerical example and distinguishes the linear and
+logarithmic measures. Section 3 shows how each mechanism produces equal
+shares or a predicted departure. Section 4 opens with an observed comparison
+and works the 78.8% processor forecast from a 100-millisecond budget.
+Section 5 uses a 4 kg rod to show why equal chances of a cut position do
+not produce equal mass per doubling. Section 6 works through the published
+yeast forecast from birth measurements and gives the independent census test.
+The [local PDF](paper.pdf) is ready for author review. The test suite ran 849
+Python tests with 43 skips and passed all 27 JavaScript tests. All 46 registered
+runs and 1,168 file references verified. The independent yeast census and
+the journal submission decision remain separate next steps.
 
 **30 November — the yeast forecast is public before an independent census.**
 The [dated forecast and scoring protocol](https://github.com/ttm/orthopolity/blob/339c7c8f908d6df2bd0156e25051c084c449640a/docs/cell-mass-shift.md)
