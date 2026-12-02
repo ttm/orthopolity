@@ -1,6 +1,6 @@
 # Project status and handoff
 
-Last updated 1 December 2026. **Read this first in a new session.** It records what the authors
+Last updated 2 December 2026. **Read this first in a new session.** It records what the authors
 intend, what has been done and found, the current assessment, and the next steps, with pointers
 to the files that hold the details.
 
@@ -23,7 +23,7 @@ distance for each culture and for their mean. The published 0.10 tolerance
 applies to the mean comparison.
 
 **30 November — second manuscript revision after author discussion.** The
-[article](paper.md) opens with fifteen people whose groups hold equal totals
+[article](archive/2026-11-30/paper-readability-revision.pdf) opens with fifteen people whose groups hold equal totals
 while individuals hold unequal amounts. The introduction explains why
 reducing inequality can require sustained effort when the processes that
 generate it keep operating. It ends with a roadmap. Section 2 derives the
@@ -34,10 +34,13 @@ and works the 78.8% processor forecast from a 100-millisecond budget.
 Section 5 uses a 4 kg rod to show why equal chances of a cut position do
 not produce equal mass per doubling. Section 6 works through the published
 yeast forecast from birth measurements and gives the independent census test.
-The [local PDF](paper.pdf) is ready for author review. The test suite ran 849
-Python tests with 43 skips and passed all 27 JavaScript tests. All 46 registered
-runs and 1,168 file references verified. The independent yeast census and
-the journal submission decision remain separate next steps.
+The 15-page PDF reviewed at 22:10 CET was recovered on 2 December from
+local Git blob `7777bfd27dca66160b8a60c1d231a15bf860a8ca` and archived
+at the link above. It matches both the
+rebuild from the saved source and the archived page renders. The test
+suite ran 849 Python tests with 43 skips and passed all 27 JavaScript tests.
+All 46 registered runs and 1,168 file references verified. The independent
+yeast census and the journal submission decision remain separate next steps.
 
 **30 November — the yeast forecast is public before an independent census.**
 The [dated forecast and scoring protocol](https://github.com/ttm/orthopolity/blob/339c7c8f908d6df2bd0156e25051c084c449640a/docs/cell-mass-shift.md)
